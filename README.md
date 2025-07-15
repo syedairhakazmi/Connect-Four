@@ -55,27 +55,27 @@ README.md        # This file
 ```
 
 ## 🛠️ Technologies Used
--- Python 3.x
+- Python 3.x
 
--- Minimax Algorithm
+- Minimax Algorithm
 
--- Alpha-Beta Pruning
+- Alpha-Beta Pruning
 
--- 2D Lists for board representation
+- 2D Lists for board representation
 
--- Text-based UI (no external libraries)
+- Text-based UI (no external libraries)
 
 ## 🏁 End Conditions
--- ✅ If a player connects four discs in any direction, they win.
+- ✅ If a player connects four discs in any direction, they win.
 
--- ❌ If no valid moves are left, it's a draw.
+- ❌ If no valid moves are left, it's a draw.
 
--- 🎉 Game ends with a message announcing the winner or a draw.
+- 🎉 Game ends with a message announcing the winner or a draw.
 
 ## 📃 License
 This project is open-source and available under the MIT License.
 
 ## 🙋‍♀️ Author
--- Syeda Irha Azhar Kazmi
--- BS Artificial Intelligence, FAST NUCES Islamabad
--- LinkedIn · GitHub
+- Syeda Irha Azhar Kazmi
+- BS Artificial Intelligence, FAST NUCES Islamabad
+- LinkedIn · GitHub
