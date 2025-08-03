@@ -77,5 +77,4 @@ This project is open-source and available under the MIT License.
 
 ## 🙋‍♀️ Author
 - Syeda Irha Azhar Kazmi
-- BS Artificial Intelligence, FAST NUCES Islamabad
 - LinkedIn · GitHub
