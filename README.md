@@ -1,4 +1,4 @@
-# 🎮 Connect Four – Python Game with AI (Minimax + Alpha-Beta Pruning)
+# 🎮 Connect Four - Python Game with AI (Minimax + Alpha-Beta Pruning)
 
 A colourful, kid-friendly take on the classic **Connect Four**, built with **Python and Pygame**. Play against a friend, or against an AI that uses the **Minimax algorithm** with **Alpha-Beta pruning**.
 
